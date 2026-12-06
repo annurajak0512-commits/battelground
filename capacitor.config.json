@@ -1,0 +1,9 @@
+{
+  "appId": "com.battleground.game",
+  "appName": "Battle Ground",
+  "webDir": "www",
+  "backgroundColor": "#1b1030",
+  "android": {
+    "allowMixedContent": false
+  }
+}
